@@ -1,0 +1,8 @@
+pandas
+requests
+PyPDF2
+mcp
+langgraph
+langchain-openai
+langchain-core
+langchain
